@@ -1,0 +1,1 @@
+[http://saami.uni-freiburg.de The Freiburg Research Group in Saami Studies]
