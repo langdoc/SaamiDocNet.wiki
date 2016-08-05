@@ -1,9 +1,5 @@
-sjt
-
-sjd
-
-sia
-
-sms
-
-sme
+[[Ter Saami]]
+[[Kildin Saami]]
+[[Akkala Saami]]
+[[Skolt Saami]]
+[[Northern Saami]]
